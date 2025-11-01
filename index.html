@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: #5d5b5b; 
+        }
+        .yijihezi{
+            width: 300px;
+            height: 700px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .yijiliebiao{
+            display: flex;
+            flex-direction: column; 
+            align-items: center; 
+        }
+        .yijiliebiao>li{
+            background-color: #eee;
+            width: 90px;
+            height: 40px;
+            display: flex;  
+            justify-content: center; 
+            align-items: center; 
+            border-radius: 5px;
+            margin: 20px; 
+            position: relative; 
+        }
+        .erjihezi{
+            position: absolute; 
+            top: 0px;
+            left: 100px; 
+            width: 90px;
+            background-color:#e7e9545a;
+            border-radius: 5px;
+            display: none; 
+        }
+        .erjiliebiao{
+            padding: 10px;
+        }
+        .erjiliebiao li{
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 2px 0;  
+        }
+        .yijiliebiao>li:hover{
+            background-color: rgba(0, 247, 255, 0.221);
+        }
+        .yijiliebiao>li:hover .erjihezi{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li>
+                <a href="">
+                    <span class="">电视剧</span>
+                </a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="">古装</a></li>
+                        <li><a href="">悬疑</a></li>
+                        <li><a href="">家庭</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="">
+                    <span class="">综艺</span>
+                </a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="">游戏</a></li>
+                        <li><a href="">情感</a></li>
+                        <li><a href="">音乐</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="">
+                    <span class="">电影</span>
+                </a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="">喜剧</a></li>
+                        <li><a href="">犯罪</a></li>
+                        <li><a href="">科幻</a></li>
+                    </ul>
+                </div>   
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
